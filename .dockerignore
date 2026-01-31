@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv
+.pdf
+venv/
+.git
+.gitignore
+README.md
+*.log
+.pytest_cache/
+.idea/
+*.egg-info/
+dist/
+build/
